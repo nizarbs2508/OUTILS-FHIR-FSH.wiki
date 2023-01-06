@@ -3,3 +3,7 @@ Dans ce document nous allons expliquer les différents outillage dont un opérat
 Parmi ces outillages on trouve SUSHI, GoFSH, VSCode et ces différents extensions et plugins a installer, GitHub, FSH Online, FSH Finder et FSH School.
 
 ![](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/Image1.png)
+
+Nous allons commencer dans le reste du document par donner un descriptif sur le langage FSH 
+
+et expliquer les différents ressources et outils.
