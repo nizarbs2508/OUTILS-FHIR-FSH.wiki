@@ -25,11 +25,9 @@ Ci-après un exemple qui montre les différences entre le fichier en entrée et 
 
 ![](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/Image2.png)
 
-Pour plus d’informations sur SUSHI, le document relatif est publié sur GitHub à l’adresse suivante :
+Pour plus d’informations sur SUSHI, le wiki relatif est publié sur GitHub à l’adresse suivante : https://github.com/nizarbs2508/SUSHI-FHIR/wiki.
 
-https://github.com/nizarbs2508/SUSHI-FHIR .
 
-Ce document s'appel «FHIR_WITH_SUSHI.docx»
 
 
 [![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/Ressources-et-outils-FSH)
