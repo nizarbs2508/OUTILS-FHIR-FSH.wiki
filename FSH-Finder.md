@@ -1,3 +1,5 @@
+FSH Finder Script pour trouver les référentiels GitHub contenant du code [FSH .](https://fshschool.org/)
+
 Le lien pour FSH **finder** est <https://fshschool.org/fsh-finder>
 
 Il s'agit d'une liste de référentiels GitHub contenant du code FSH. Seuls les référentiels qui utilisent la configuration FSH ou SUSHI sur la branche par défaut sont inclus. Consulter le README pour plus de détails sur la façon dont cela fonctionne.
