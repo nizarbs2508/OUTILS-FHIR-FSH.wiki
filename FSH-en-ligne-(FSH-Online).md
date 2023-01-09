@@ -13,3 +13,6 @@ Cet outil est recommandé pour
 - Convertir rapidement FHIR en FSH
 - Déboguer les définitions FSH
 - Signaler les erreurs 
+
+[![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/Extension-de-VS-code)
+[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/FSH-finder)
