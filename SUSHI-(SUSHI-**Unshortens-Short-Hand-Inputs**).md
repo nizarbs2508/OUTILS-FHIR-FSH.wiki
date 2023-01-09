@@ -27,4 +27,8 @@ Pour plus d’informations sur SUSHI, le document relative est publié sur GitHu
 
 https://github.com/nizarbs2508/SUSHI-FHIR .
 
-Ce document est nommé «FHIR_WITH_SUSHI.docx»
+Ce document s'appel «FHIR_WITH_SUSHI.docx»
+
+
+[![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/Ressources-et-outils-FSH)
+[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/GoFSH)
