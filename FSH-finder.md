@@ -15,3 +15,8 @@ Plus de 100 guides de mise en œuvre :
 - Covid SANER, Logica
 - Bouton bleu CARIN
 - Certificat de vaccination SMART…
+
+
+
+[![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/FSH-en-ligne-(FSH-Online))
+[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/FSH-School)
