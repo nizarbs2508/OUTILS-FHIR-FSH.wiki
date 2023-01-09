@@ -1,3 +1,5 @@
+FSH School est l'endroit pour apprendre et essayer FHIR Shorthand
+
 Le lien pour FSH School est le suivant <https://fshschool.org/>
 
 Il s’agit d’un portail qui ramène à de nombreux autres sous liens :
