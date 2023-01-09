@@ -1,6 +1,6 @@
 Dans ce document nous allons expliquer les différents outillage dont un opérateur FHIR de l'ANS a besoin.
 
-Parmi ces outillages on trouve SUSHI, GoFSH, VSCode et ces différents extensions et plugins a installer, GitHub, FSH Online, FSH Finder et FSH School.
+Parmi ces outils on trouve SUSHI, GoFSH, VSCode et ces différents extensions et plugins à installer, GitHub, FSH Online, FSH Finder et FSH School.
 
 [![SUSHI.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/SUSHI.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki) 
 [![GoHSH.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/GoFSH.png)](https://github.com/nizarbs2508/GoFSH-FHIR/wiki) 
@@ -10,7 +10,7 @@ Parmi ces outillages on trouve SUSHI, GoFSH, VSCode et ces différents extension
 [![FSHSchool.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/FSHSchool.png)](https://fshschool.org/)  
 
 
-Nous allons commencer dans le reste du document par donner un descriptif sur le langage FSH et expliquer les différents ressources et outils.
+Nous allons commencer dans ce qui suit par donner une description sur le langage FSH et expliquer les différents ressources et outils.
 
 
 [![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki)
