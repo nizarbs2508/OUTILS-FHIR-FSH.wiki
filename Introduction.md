@@ -12,14 +12,7 @@ Parmi ces outillages on trouve SUSHI, GoFSH, VSCode et ces différents extension
 
 Nous allons commencer dans le reste du document par donner un descriptif sur le langage FSH et expliquer les différents ressources et outils.
 
-
+<p align="left">
 [![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki)
+</p>
 [![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/Pr%C3%A9requis)
- 
-   
-
-
-
-***
-
-***
