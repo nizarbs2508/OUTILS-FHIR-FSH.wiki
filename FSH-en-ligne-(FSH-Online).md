@@ -1,6 +1,4 @@
-FSH Online est une application Web pour la création de [FHIR Shorthand (FSH)](https://build.fhir.org/ig/HL7/fhir-shorthand/) et l'exécution du compilateur [SUSHI](https://github.com/FHIR/sushi) sur le FSH créé directement dans un navigateur Web. Il exécute également le décompilateur [GoFSH](https://github.com/FHIR/GoFSH) pour traduire les définitions FHIR en FSH. Il est disponible sur https://fshschool.org/FSHOnline/ .
-
-Le lien pour exécuter le FSH en ligne : <https://fshschool.org/FSHOnline/#/>
+FSH Online est une application Web pour la création de [FHIR Shorthand (FSH)](https://build.fhir.org/ig/HL7/fhir-shorthand/) et l'exécution du compilateur [SUSHI](https://github.com/nizarbs2508/SUSHI-FHIR) sur le FSH créé directement dans un navigateur Web. Il exécute également le décompilateur [GoFSH](https://github.com/nizarbs2508/GoFSH-FHIR) pour traduire les définitions FHIR en FSH. Il est disponible sur https://fshschool.org/FSHOnline/ .
 
 C’est un outil utilisé pour : 
 
