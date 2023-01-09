@@ -69,3 +69,7 @@ Dans cette procédure pas à pas, nous ne devons pas avoir de conflits. Nous som
 1. Cliquer sur Fusionner la demande de tirage pour fusionner les modifications dans main.
 1. Cliquer sur Confirmer la fusion. Nous allons recevoir un message indiquant que la demande a été correctement fusionnée et fermée.
 1. Cliquer sur Supprimer la branche. Maintenant que notre demande de tirage est fusionnée et que nos modifications sont dans main, nous pouvons supprimer en toute sécurité la branche. Si nous voulons apporter d’autres modifications à notre projet, nous pouvons toujours créer une branche et répéter ce processus.
+
+[![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/FSH-School)
+[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/Conclusion)
+
