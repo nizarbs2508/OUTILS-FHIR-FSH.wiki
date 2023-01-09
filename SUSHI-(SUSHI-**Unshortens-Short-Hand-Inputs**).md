@@ -12,7 +12,7 @@ Les nouveautés apportées par SUSHI sont :
 - Les chemins d'indentation (Indent paths)
 - Hiérarchie des concepts et règles du caret (Concept Hierarchy & Caret Rules)
 - Sortie FSH prétraitée (Preprocessed FSH Output)
-- D'autres changements :
+- D'autres changements comme :
   * L'espace avant \* est maintenant significatif 
   * Syntaxe obsolète non prise en charge
   * Format de projet hérité non pris en charge
