@@ -1,3 +1,5 @@
+Visual Studio Code est un éditeur de code extensible développé par Microsoft pour Windows, Linux et macOS. Les fonctionnalités incluent la prise en charge du débogage, la mise en évidence de la syntaxe, la complétion intelligente du code, les snippets, la refactorisation du code et Git intégré.
+
 IL faut tout d’abord commencer par installer Visual Studio Code Editor.
 
 Pour installer l’extension « vscode-language-fsh » il faut aller sur la page <https://marketplace.visualstudio.com/items?itemName=MITRE-Health.vscode-language-fsh> 
