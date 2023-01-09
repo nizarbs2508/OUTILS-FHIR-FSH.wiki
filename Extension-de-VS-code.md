@@ -92,11 +92,13 @@ La tâche **test** produira souvent (mais pas toujours) une erreur si elle est e
 ## Mise à jour de la grammaire
 Le **src/lang/** répertoire contient le lexer et parseur FSH. Lorsque la grammaire FSH change, les fichiers de ce répertoire devront être mis à jour. Ces fichiers sont générés dans le projet SUSHI en exécutant ANTLR sur les fichiers grammaire de définition. Les fichiers sont ensuite copiés du projet SUSHI vers ce projet. Les fichiers à copier sont :
 
-
-
 - FSH.tokens
 - FSHLexer.tokens
 - FSHLexer.js
 - FSHListener.js
 - FSHParser.js
 - FSHVisitor.js
+
+
+[![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/GoFSH)
+[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/FSH-en-ligne-(FSH-Online))
