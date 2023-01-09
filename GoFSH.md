@@ -15,10 +15,10 @@ Les nouveautés apportées par GoFSH sont :
 - Support de plusieurs format en sortie
 - Prise en charge FSH STU1 et indexation douce
 - Permet le développement des :
-- Modèles logiques et ressources (Logical Models & Resources)
-- Systèmes de code hiérarchiques (Hierarchical CodeSystems)
-- Règles du caret conceptuel (Concept Caret Rules)
-- Chemins d'indentation (Indent paths)
+  * Modèles logiques et ressources (Logical Models & Resources)
+  * Systèmes de code hiérarchiques (Hierarchical CodeSystems)
+  * Règles du caret conceptuel (Concept Caret Rules)
+  * Chemins d'indentation (Indent paths)
 
 Le document GoFSH est publié sur GitHub à l’adresse suivante : <https://github.com/nizarbs2508/GoFSH-FHIR>. Ce document s'appel «GoFSH.docx»
 
