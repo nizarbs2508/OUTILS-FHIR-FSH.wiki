@@ -1,3 +1,5 @@
+SUSHI (aka "SUSHI Unshortens Short Hand Inputs) est un interpréteur/compilateur de ligne de commande d'implémentation de référence pour FHIR Shorthand (FSH).
+
 Le projet SUSHI est publié sur GitHub à l’adresse suivante : <https://github.com/FHIR/sushi>
 
 Prenons l’exemple de la version 2.0.0-beta.1 de SUSHI. 
