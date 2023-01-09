@@ -9,3 +9,6 @@ Il s’agit d’un portail qui ramène à de nombreux autres sous liens :
 - Plusieurs autres tutoriels
 - Présentations
 - Plusieurs autres ressources
+
+[![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/FSH-finder)
+[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/GitHub)
