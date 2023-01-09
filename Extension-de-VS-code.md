@@ -2,9 +2,7 @@ Visual Studio Code est un éditeur de code extensible développé par Microsoft 
 
 IL faut tout d’abord commencer par installer Visual Studio Code Editor.
 
-Pour installer l’extension « vscode-language-fsh » il faut aller sur la page <https://marketplace.visualstudio.com/items?itemName=MITRE-Health.vscode-language-fsh> 
-
-et cliquer sur « Install ».
+Pour installer l’extension « vscode-language-fsh » il faut aller sur la page <https://marketplace.visualstudio.com/items?itemName=MITRE-Health.vscode-language-fsh> et cliquer sur « Install ».
 
 Il s’agit d’une extension de prise en charge linguistique pour le langage FHIR Shorthand (FSH).
 
