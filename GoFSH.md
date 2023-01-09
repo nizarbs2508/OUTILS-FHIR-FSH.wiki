@@ -18,4 +18,9 @@ Les nouveautés apportées par GoFSH sont :
 - Règles du caret conceptuel (Concept Caret Rules)
 - Chemins d'indentation (Indent paths)
 
-Le document GoFSH est publié sur GitHub à l’adresse suivante : <https://github.com/nizarbs2508/GoFSH-FHIR>. Ce document est nommé «GoFSH.docx»
+Le document GoFSH est publié sur GitHub à l’adresse suivante : <https://github.com/nizarbs2508/GoFSH-FHIR>. Ce document s'appel «GoFSH.docx»
+
+
+[![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/SUSHI-(SUSHI-**Unshortens-Short-Hand-Inputs**))
+[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/Extension-de-VS-code)
+
