@@ -101,4 +101,4 @@ Le **src/lang/** répertoire contient le lexer et parseur FSH. Lorsque la gramma
 
 
 [![precedent.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/left.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/GoFSH)
-[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/FSH-en-ligne-(FSH-Online))
+[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/FSH-en-ligne-(FSH-Online))
