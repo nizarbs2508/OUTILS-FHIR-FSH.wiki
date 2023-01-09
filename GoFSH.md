@@ -1,3 +1,5 @@
+GoFSH est un décompilateur FHIR Shorthand (FSH), capable de convertir les définitions FHIR formelles de JSON en FSH.
+
 Le projet GoFSH existe sur GitHub sur l’adresse suivante : <https://github.com/FHIR/GoFSH>
 
 La version actuelle de GoFSH est 1.x.
